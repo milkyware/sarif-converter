@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.0.29](https://github.com/milkyware/sarif-converter/compare/v0.0.28...v0.0.29) (2026-12-22)
+
+
+### 🧹 Maintenance
+
+* **deps:** update dependency sarif.sdk to 5.10.0 ([#123](https://github.com/milkyware/sarif-converter/issues/123)) ([e7d458c](https://github.com/milkyware/sarif-converter/commit/e7d458ce1eb30cff50efef6de00921df78210e51))
+* **deps:** update dependency serilog.extensions.logging to 11.0.1 ([#117](https://github.com/milkyware/sarif-converter/issues/117)) ([6ec9450](https://github.com/milkyware/sarif-converter/commit/6ec945007953d03b87b7800afb8e0c4889a30914))
+* **deps:** update dependency serilog.sinks.console to 6.1.2 ([#118](https://github.com/milkyware/sarif-converter/issues/118)) ([d92049d](https://github.com/milkyware/sarif-converter/commit/d92049da26997fe0c2842eb6cb84011af75b9ec7))
+* **deps:** update mstest monorepo to 2.5.3 ([#119](https://github.com/milkyware/sarif-converter/issues/119)) ([d4bdc48](https://github.com/milkyware/sarif-converter/commit/d4bdc4852b218a716b52060b926f8777ac0e54fc))
+* **deps:** update xunit-dotnet monorepo ([#120](https://github.com/milkyware/sarif-converter/issues/120)) ([97d7da6](https://github.com/milkyware/sarif-converter/commit/97d7da665300a77710a739bc0ade971745927c01))
+
 ## [0.0.28](https://github.com/milkyware/sarif-converter/compare/v0.0.27...v0.0.28) (2026-12-09)
 
 
